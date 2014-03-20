@@ -1,1 +1,8 @@
 Welcome to the Calibre-Aladin.co.kr-Metadata-Source-Plugin wiki!
+
+
+http://www.mobileread.com/forums/showthread.php?t=236077
+
+[[http://sseeookk.tistory.com/entry/칼리버Calibre-도서-관리-프로그램-알라딘에서-한글-책-정보를-가져오기|http://sseeookk.tistory.com/entry/%EC%B9%BC%EB%A6%AC%EB%B2%84Calibre-%EB%8F%84%EC%84%9C-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%95%8C%EB%9D%BC%EB%94%98%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-%EC%B1%85-%EC%A0%95%EB%B3%B4%EB%A5%BC-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0]]
+
+
